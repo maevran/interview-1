@@ -1,0 +1,13 @@
+[
+  {
+    "po_ref": "4471",
+    "vendor_ruc": "20512345678",
+    "ship_to": "TDA-MIR",
+    "eta": "2026-12-04T02:00:00Z",
+    "state": "OPEN",
+    "lines": [
+      { "sku": "LEC-1L", "qty_units": 24 },
+      { "sku": "YOG-500", "qty_units": 36 }
+    ]
+  }
+]
