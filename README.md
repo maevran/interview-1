@@ -17,12 +17,12 @@ npm run typecheck
 
 Las instrucciones de la etapa actual están en `docs/`. Empieza por `docs/etapa-1.md`.
 
-## Al terminar cada etapa
+## Al terminar la Etapa 1
 
-Guarda y sube tu trabajo:
+Guarda tu trabajo:
 
 ```sh
-git add -A && git commit -m "Etapa 1" && git push
+git add -A && git commit -m "Etapa 1"
 ```
 
 ## Para empezar la Etapa 2
@@ -33,3 +33,14 @@ Solo cuando el entrevistador te lo indique:
 git pull --no-rebase --no-edit
 npm run stage2
 ```
+
+## Al terminar la Etapa 2
+
+Guarda tu trabajo y genera el archivo de entrega:
+
+```sh
+git add -A && git commit -m "Etapa 2"
+git bundle create entrega.bundle --all
+```
+
+Envía el archivo `entrega.bundle` al entrevistador por el chat de la llamada.
